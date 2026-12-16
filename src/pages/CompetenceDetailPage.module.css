@@ -1,0 +1,84 @@
+.pageWrapper {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 80px;
+  padding-bottom: 40px;
+}
+
+.mainTextContainer {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  font-family: 'Inter Variable', sans-serif;
+  color: #ffffff;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  width: min(1100px, calc(100% - 32px));
+}
+
+.competenceImage {
+  justify-self: center;
+  align-self: center;
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  object-fit: cover;
+}
+
+.textBlock {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+}
+
+.mainTitle {
+  font-weight: 900;
+  font-size: clamp(2rem, 5vw, 3.3rem);
+  margin: 0;
+}
+
+.mainText {
+  font-weight: 300;
+  font-size: clamp(0.95rem, 1.8vw, 1.1rem);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.backButton {
+  margin-top: 30px;
+}
+
+.notFound {
+  font-family: 'Inter Variable', sans-serif;
+  color: #ffffff;
+  padding: 24px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+}
+
+@media (max-width: 900px) {
+  .mainTextContainer {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .pageWrapper {
+    padding-top: 110px;
+  }
+}

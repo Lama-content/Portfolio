@@ -1,0 +1,76 @@
+.mainTextContainer {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  font-family: 'Inter Variable', sans-serif;
+  color: #ffffff;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  margin-top: 20px;
+  width: min(1100px, calc(100% - 32px));
+}
+
+.linkedInLink {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.linkedInImage {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  transition: transform 0.25s ease;
+}
+
+.linkedInLink:hover .linkedInImage {
+  transform: scale(1.05);
+}
+
+.mainContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+}
+
+.mainTitle {
+  font-weight: 900;
+  font-size: clamp(2rem, 5vw, 3.3rem);
+  margin: 0;
+}
+
+.mainText {
+  font-weight: 300;
+  font-size: clamp(0.95rem, 1.8vw, 1.1rem);
+  font-style: italic;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.mainText a {
+  color: #9bd3ff;
+  text-decoration: underline;
+}
+
+.mainText a:hover {
+  color: #ffffff;
+}
+
+@media (max-width: 900px) {
+  .mainTextContainer {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .mainTextContainer {
+    width: calc(100% - 16px);
+    margin-top: 8px;
+    padding: 12px;
+  }
+}

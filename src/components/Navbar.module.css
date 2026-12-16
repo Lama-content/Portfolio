@@ -1,0 +1,58 @@
+.mainNav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  margin: 0;
+  padding: 10px;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+  background-color: #000000;
+  width: 100%;
+  height: auto;
+}
+
+.mainNav a,
+.mainNav .titre span {
+  padding: 10px;
+  display: block;
+  color: #ffffff;
+  text-decoration: none;
+  font-family: 'Bungee', system-ui;
+  font-weight: 400;
+  font-size: 14pt;
+  height: auto;
+}
+
+.pushRight {
+  margin-left: auto;
+}
+
+.activeLink {
+  text-decoration: underline !important;
+  text-underline-offset: 6px;
+}
+
+@media (max-width: 600px) {
+  .mainNav {
+    justify-content: center;
+    padding: 8px;
+  }
+
+  .mainNav a {
+    font-size: 9pt;
+    padding: 8px;
+  }
+
+  .mainNav .titre span {
+    font-size: 11pt;
+    padding: 6px 10px;
+  }
+
+  .pushRight {
+    margin-left: 0;
+  }
+}
